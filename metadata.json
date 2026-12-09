@@ -1,0 +1,6 @@
+{
+  "name": "Violin Practice Archive",
+  "description": "A minimalist violin practice journal organized by composer books with embedded YouTube practice recordings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

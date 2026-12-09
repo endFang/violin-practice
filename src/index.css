@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "IM Fell English", "Shippori Mincho", "Noto Serif SC", Georgia, "Times New Roman", serif;
+  --font-sans: "EB Garamond", "Shippori Mincho", "Noto Serif SC", Georgia, "Times New Roman", serif;
+  --font-mono: "EB Garamond", "Shippori Mincho", "Noto Serif SC", Georgia, "Times New Roman", serif;
+  --font-note: "Caveat", "Klee One", "LXGW WenKai TC", "Kaiti SC", "STKaiti", "KaiTi", cursive;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f4f1e8;
+    color: #181715;
+    font-family: var(--font-sans);
+    min-height: 100%;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  body {
+    background-image: radial-gradient(
+        rgba(24, 23, 21, 0.032) 0.75px,
+        transparent 0.75px
+      ),
+      radial-gradient(rgba(145, 130, 105, 0.035) 0.75px, #f4f1e8 0.75px);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
+  }
+}
+
+.font-poster {
+  font-family: var(--font-display);
+}
+
+.font-note {
+  font-family: var(--font-note);
+}
+
+.printed-num {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Subtle archival scrollbar for the right-hand programme panel */
+.swiss-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(24, 23, 21, 0.24) transparent;
+}
+
+.swiss-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.swiss-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.swiss-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(24, 23, 21, 0.2);
+}
+
+.swiss-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(24, 23, 21, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
