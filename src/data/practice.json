@@ -1,222 +1,322 @@
 [
   {
-    "id": "vivaldi-01",
-    "composer": "Antonio Vivaldi",
-    "bookTitle": "Concertos & The Four Seasons, Op. 3 / Op. 8",
-    "title": "Concerto in A Minor, Op. 3 No. 6 — I. Allegro",
-    "category": "Repertoire",
-    "learnedYear": 2025,
-    "youtubeUrl": "https://www.youtube.com/watch?v=8H4zW1tM2iY",
-    "comment": "Crisp Baroque articulation; contrast forte tutti statements with tender piano echoes."
-  },
-  {
-    "id": "vivaldi-02",
-    "composer": "Antonio Vivaldi",
-    "bookTitle": "Concertos & The Four Seasons, Op. 3 / Op. 8",
-    "title": "The Four Seasons: Spring — I. Allegro",
-    "category": "Repertoire",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=mFWQgxXM_b8",
-    "comment": "Keep the bird-call trills sparkling and rhythmic without rushing the cadence."
-  },
-  {
-    "id": "vivaldi-03",
-    "composer": "Antonio Vivaldi",
-    "bookTitle": "Concertos & The Four Seasons, Op. 3 / Op. 8",
-    "title": "Concerto in A Minor, Op. 3 No. 6 — II. Largo",
-    "category": "Repertoire",
-    "learnedYear": 2026
-  },
-  {
-    "id": "wohlfahrt-01",
+    "id": "franz-wohlfahrt-01",
     "composer": "Franz Wohlfahrt",
     "bookTitle": "60 Studies for the Violin, Op. 45",
-    "title": "Study No. 1 in C Major — Allegro moderato",
+    "title": "No.1",
     "category": "Etude",
-    "learnedYear": 2025,
-    "youtubeUrl": "https://www.youtube.com/watch?v=0s9yR5-J8gQ",
-    "comment": "Even bow distribution across eighth notes in the middle half of the bow."
+    "learnedDate": "2024-10-20"
   },
   {
-    "id": "wohlfahrt-02",
+    "id": "franz-wohlfahrt-02",
     "composer": "Franz Wohlfahrt",
     "bookTitle": "60 Studies for the Violin, Op. 45",
-    "title": "Study No. 4 in G Major — Flowing Slurs",
+    "title": "No.2",
     "category": "Etude",
-    "learnedYear": 2025
+    "learnedDate": "2024-11-10"
   },
   {
-    "id": "wohlfahrt-03",
+    "id": "franz-wohlfahrt-03",
     "composer": "Franz Wohlfahrt",
     "bookTitle": "60 Studies for the Violin, Op. 45",
-    "title": "Study No. 12 — Détaché & String Crossings",
+    "title": "No.3",
     "category": "Etude",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=e4d0vJeP4m8",
-    "comment": "Minimal elbow motion on D-to-A string crossings; let the wrist lead the wave."
+    "learnedDate": "2024-11-10"
   },
   {
-    "id": "wohlfahrt-04",
+    "id": "franz-wohlfahrt-04",
     "composer": "Franz Wohlfahrt",
     "bookTitle": "60 Studies for the Violin, Op. 45",
-    "title": "Study No. 31 — First & Third Position Shifts",
+    "title": "No.4",
     "category": "Etude",
-    "learnedYear": 2026,
-    "comment": "Lighten thumb pressure before shifting and listen for the silent guide note."
+    "learnedDate": "2024-12-22"
   },
   {
-    "id": "kreisler-01",
-    "composer": "Fritz Kreisler",
-    "title": "Praeludium and Allegro (in the Style of Pugnani)",
-    "category": "Repertoire",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=6JQm5aSjX6g",
-    "comment": "Broad, resonant opening chords with relaxed bow weight into the string."
-  },
-  {
-    "id": "kayser-01",
-    "composer": "Heinrich Ernst Kayser",
-    "bookTitle": "36 Elementary & Progressive Studies, Op. 20",
-    "title": "Study No. 1 in C Major — Whole Bow Détaché",
+    "id": "franz-wohlfahrt-05",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.5",
     "category": "Etude",
-    "learnedYear": 2025,
-    "youtubeUrl": "https://www.youtube.com/watch?v=xV-h4r8mW5Q",
-    "comment": "Keep the bow parallel to the bridge all the way to the tip; relax the right shoulder on up-bows."
+    "learnedDate": "2024-11-10"
   },
   {
-    "id": "kayser-02",
-    "composer": "Heinrich Ernst Kayser",
-    "bookTitle": "36 Elementary & Progressive Studies, Op. 20",
-    "title": "Study No. 2 in A Minor — Smooth Legato",
+    "id": "franz-wohlfahrt-06",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.6",
     "category": "Etude",
-    "learnedYear": 2025
+    "learnedDate": "2024-12-29"
   },
   {
-    "id": "kayser-03",
-    "composer": "Heinrich Ernst Kayser",
-    "bookTitle": "36 Elementary & Progressive Studies, Op. 20",
-    "title": "Study No. 7 in D Major — Crisp Martelé",
+    "id": "franz-wohlfahrt-07",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.7",
     "category": "Etude",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=9x2zR3qQ7sA",
-    "comment": "Clear consonant bite at the start of each stroke followed by immediate weight release."
+    "learnedDate": "2025-01-12"
   },
   {
-    "id": "hrimaly-01",
-    "composer": "Jan Hřímalý",
-    "bookTitle": "Scale-Studies for the Violin",
-    "title": "G Major — 3-Octave Scale & Arpeggios",
-    "category": "Scales",
-    "learnedYear": 2025,
-    "youtubeUrl": "https://www.youtube.com/watch?v=l-dYNttdgl0",
-    "comment": "Practiced against an open G drone; keep the third-position shift on the A string relaxed."
-  },
-  {
-    "id": "hrimaly-02",
-    "composer": "Jan Hřímalý",
-    "bookTitle": "Scale-Studies for the Violin",
-    "title": "D Major — 2-Octave Broken Thirds",
-    "category": "Scales",
-    "learnedYear": 2025
-  },
-  {
-    "id": "hrimaly-03",
-    "composer": "Jan Hřímalý",
-    "bookTitle": "Scale-Studies for the Violin",
-    "title": "A Minor Melodic — 3-Octave Shifting Drill",
-    "category": "Scales",
-    "learnedYear": 2026,
-    "comment": "Check raised F# and G# ascending versus natural G and F on the descent."
-  },
-  {
-    "id": "bach-01",
-    "composer": "Johann Sebastian Bach",
-    "bookTitle": "Sonatas & Partitas, BWV 1001–1006",
-    "title": "Partita No. 2 in D Minor — Allemanda",
-    "category": "Repertoire",
-    "learnedYear": 2025,
-    "youtubeUrl": "https://www.youtube.com/watch?v=6KaYzg0sHook",
-    "comment": "Let the harmonic bass notes breathe before moving into each sixteenth-note line."
-  },
-  {
-    "id": "bach-02",
-    "composer": "Johann Sebastian Bach",
-    "bookTitle": "Sonatas & Partitas, BWV 1001–1006",
-    "title": "Partita No. 2 in D Minor — Sarabanda",
-    "category": "Repertoire",
-    "learnedYear": 2026,
-    "comment": "Roll three-note chords gently with a warm contact point closer to the fingerboard."
-  },
-  {
-    "id": "bach-03",
-    "composer": "Johann Sebastian Bach",
-    "bookTitle": "Sonatas & Partitas, BWV 1001–1006",
-    "title": "Partita No. 3 in E Major — Preludio",
-    "category": "Repertoire",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=3w3vN5B6dA0"
-  },
-  {
-    "id": "massenet-01",
-    "composer": "Jules Massenet",
-    "title": "Méditation from Thaïs",
-    "category": "Repertoire",
-    "learnedYear": 2025,
-    "comment": "Sustained singing tone across high A-string shifts; keep vibrato continuous through bow changes."
-  },
-  {
-    "id": "kreutzer-01",
-    "composer": "Rodolphe Kreutzer",
-    "bookTitle": "42 Studies or Caprices",
-    "title": "Etude No. 2 in C Major — Bowing Variants",
+    "id": "franz-wohlfahrt-08",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.8",
     "category": "Etude",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=6JQm5aSjX6g",
-    "comment": "Practiced with basic détaché and 2-slurred / 2-separate variants at 76 BPM."
+    "learnedDate": "2025-01-12"
   },
   {
-    "id": "kreutzer-02",
-    "composer": "Rodolphe Kreutzer",
-    "bookTitle": "42 Studies or Caprices",
-    "title": "Etude No. 8 in E Major — Arpeggiated Crossings",
+    "id": "franz-wohlfahrt-09",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.9",
     "category": "Etude",
-    "learnedYear": 2026
+    "learnedDate": "2025-02-09"
   },
   {
-    "id": "hezhanhao-01",
-    "composer": "何占豪 · 陈钢",
-    "bookTitle": "梁祝小提琴协奏曲",
-    "title": "爱情主题与化蝶 — Adagio cantabile",
-    "category": "Repertoire",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=tu5XohUR3Pg",
-    "comment": "滑音要像戏曲唱腔一样自然克制，高把位换把轻一点，留出呼吸感。"
+    "id": "franz-wohlfahrt-10",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.10",
+    "category": "Etude",
+    "learnedDate": "2025-02-16"
   },
   {
-    "id": "masicong-01",
-    "composer": "马思聪",
-    "title": "思乡曲 (Nostalgia), Op. 7 No. 2",
-    "category": "Repertoire",
-    "learnedYear": 2025,
-    "comment": "G弦音色要沉下来，慢弓贴弦拉透，句尾揉弦慢慢收住。"
+    "id": "franz-wohlfahrt-11",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.11",
+    "category": "Etude",
+    "learnedDate": "2025-02-16"
   },
   {
-    "id": "hisaishi-01",
-    "composer": "久石譲",
-    "bookTitle": "Studio Ghibli & Film Works",
-    "title": "人生のメリーゴーランド — Merry-Go-Round of Life",
-    "category": "Repertoire",
-    "learnedYear": 2026,
-    "youtubeUrl": "https://www.youtube.com/watch?v=HMGetv40cri",
-    "comment": "ワルツの三拍子を感じながら、ルバートはやり過ぎず軽やかに。"
+    "id": "franz-wohlfahrt-12",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.12",
+    "category": "Etude",
+    "learnedDate": "2025-03-09"
   },
   {
-    "id": "hisaishi-02",
-    "composer": "久石譲",
-    "bookTitle": "Studio Ghibli & Film Works",
-    "title": "Summer — 菊次郎の夏",
-    "category": "Repertoire",
-    "learnedYear": 2025,
-    "comment": "軽快な弓の返しを意識して、中間部の移弦は右手の力を抜いて滑らかに。"
+    "id": "franz-wohlfahrt-13",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.13",
+    "category": "Etude",
+    "learnedDate": "2025-03-02"
+  },
+  {
+    "id": "franz-wohlfahrt-14",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.14",
+    "category": "Etude",
+    "learnedDate": "2025-04-06"
+  },
+  {
+    "id": "franz-wohlfahrt-15",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.15",
+    "category": "Etude",
+    "learnedDate": "2025-06-01"
+  },
+  {
+    "id": "franz-wohlfahrt-16",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.16",
+    "category": "Etude",
+    "learnedDate": "2025-06-29"
+  },
+  {
+    "id": "franz-wohlfahrt-17",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.17",
+    "category": "Etude",
+    "learnedDate": "2025-06-29"
+  },
+  {
+    "id": "franz-wohlfahrt-18",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.18",
+    "category": "Etude",
+    "learnedDate": "2025-08-02"
+  },
+  {
+    "id": "franz-wohlfahrt-19",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.19",
+    "category": "Etude",
+    "learnedDate": "2025-08-17"
+  },
+  {
+    "id": "franz-wohlfahrt-20",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.20",
+    "category": "Etude",
+    "learnedDate": "2025-08-31"
+  },
+  {
+    "id": "franz-wohlfahrt-21",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.21",
+    "category": "Etude",
+    "learnedDate": "2025-08-31"
+  },
+  {
+    "id": "franz-wohlfahrt-22",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.22",
+    "category": "Etude",
+    "learnedDate": "2025-09-21"
+  },
+  {
+    "id": "franz-wohlfahrt-23",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.23",
+    "category": "Etude",
+    "learnedDate": "2025-11-16"
+  },
+  {
+    "id": "franz-wohlfahrt-24",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.24",
+    "category": "Etude",
+    "learnedDate": "2025-11-30"
+  },
+  {
+    "id": "franz-wohlfahrt-25",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.25",
+    "category": "Etude",
+    "learnedDate": "2025-12-14"
+  },
+  {
+    "id": "franz-wohlfahrt-26",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.26",
+    "category": "Etude",
+    "learnedDate": "2025-10-12"
+  },
+  {
+    "id": "franz-wohlfahrt-27",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.27",
+    "category": "Etude",
+    "learnedDate": "2026-01-11"
+  },
+  {
+    "id": "franz-wohlfahrt-28",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.28",
+    "category": "Etude",
+    "learnedDate": "2026-01-18"
+  },
+  {
+    "id": "franz-wohlfahrt-29",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.29",
+    "category": "Etude",
+    "learnedDate": "2026-01-25"
+  },
+  {
+    "id": "franz-wohlfahrt-30",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.30",
+    "category": "Etude",
+    "learnedDate": "2026-03-08"
+  },
+  {
+    "id": "franz-wohlfahrt-31",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.31",
+    "category": "Etude",
+    "learnedDate": "2026-03-22"
+  },
+  {
+    "id": "franz-wohlfahrt-32",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.32",
+    "category": "Etude",
+    "learnedDate": "2026-03-22"
+  },
+  {
+    "id": "franz-wohlfahrt-33",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.34",
+    "category": "Etude",
+    "learnedDate": "2026-04-05"
+  },
+  {
+    "id": "franz-wohlfahrt-34",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.35",
+    "category": "Etude",
+    "learnedDate": "2026-04-19"
+  },
+  {
+    "id": "franz-wohlfahrt-35",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.36",
+    "category": "Etude",
+    "learnedDate": "2026-04-19"
+  },
+  {
+    "id": "franz-wohlfahrt-36",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.37",
+    "category": "Etude",
+    "learnedDate": "2026-05-10"
+  },
+  {
+    "id": "franz-wohlfahrt-37",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.38",
+    "category": "Etude",
+    "learnedDate": "2026-05-10"
+  },
+  {
+    "id": "franz-wohlfahrt-38",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.39",
+    "category": "Etude",
+    "learnedDate": "2026-07-12"
+  },
+  {
+    "id": "franz-wohlfahrt-39",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.40",
+    "category": "Etude",
+    "learnedDate": "2026-09-13"
+  },
+  {
+    "id": "franz-wohlfahrt-40",
+    "composer": "Franz Wohlfahrt",
+    "bookTitle": "60 Studies for the Violin, Op. 45",
+    "title": "No.43",
+    "category": "Etude",
+    "learnedDate": "2026-09-27"
   }
 ]

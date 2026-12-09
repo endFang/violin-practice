@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "import-csv": "node scripts/csv-to-json.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.546.0",

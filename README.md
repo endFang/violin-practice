@@ -1,45 +1,42 @@
 # Practice — Violin Practice Archive
 
-A minimalist Swiss concert poster website for recording violin repertoire, etudes, scales, short practice comments, and embedded YouTube recordings.
+A minimalist printed concert-poster website for logging violin repertoire, etudes, scales, handwritten practice notes, and embedded YouTube recordings.
 
 ---
 
-## 1. Deploy to GitHub Pages (One-Time Setup)
+## 1. Updating Entries from a Spreadsheet (Recommended)
 
-1. Push this project to a GitHub repository (make sure the default branch is `main`).
-2. In your GitHub repository, go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
-4. Push any commit to `main` (or open the **Actions** tab and click **Deploy to GitHub Pages → Run workflow**).
+Keep your pieces in `practice.csv` using Excel, Google Sheets, or Apple Numbers:
 
-Your site will build automatically and publish to `https://<your-username>.github.io/<repo-name>/`.
+| Column | Required | Example |
+| --- | --- | --- |
+| `composer` | Yes | `Johann Sebastian Bach` or `久石譲` |
+| `bookTitle` | No | `Sonatas & Partitas, BWV 1001–1006` (leave blank for standalone pieces) |
+| `title` | Yes | `Partita No. 2 in D Minor — Allemanda` |
+| `category` | Yes | `Repertoire`, `Etude`, or `Scales` |
+| `learnedDate` | No | `2026`, `2026-04`, or `2026-04-15` (also accepts `/` or `.`) |
+| `youtubeUrl` | No | `https://www.youtube.com/watch?v=...` |
+| `comment` | No | `Let the harmonic bass notes breathe.` |
 
----
+Then run the converter command to generate `src/data/practice.json`:
 
-## 2. Quick Ways to Update `src/data/practice.json`
-
-Every time you update `src/data/practice.json` and commit to `main`, GitHub Actions automatically rebuilds and updates your live website in ~30 seconds.
-
-### Option A: Use the Hidden `#edit` Helper (No Hand-Typing JSON)
-1. Open your live site with **`#edit`** added to the end of the URL (for example: `https://<your-username>.github.io/<repo-name>/#edit`).
-2. Use the slide-over form to add, edit, or remove pieces and preview them immediately.
-3. Click **Copy JSON** (or **Download File**).
-4. On GitHub.com, open `src/data/practice.json`, click the pencil (**Edit**) icon, paste the updated JSON, and click **Commit changes**.
-
-### Option B: Edit Directly on GitHub.com
-Open `src/data/practice.json` on GitHub, click **Edit**, and add an entry to the array:
-
-```json
-{
-  "id": "bach-04",
-  "composer": "Johann Sebastian Bach",
-  "bookTitle": "Sonatas & Partitas, BWV 1001–1006",
-  "title": "Partita No. 2 in D Minor — Corrente",
-  "category": "Repertoire",
-  "learnedYear": 2026,
-  "youtubeUrl": "https://www.youtube.com/watch?v=...",
-  "comment": "Keep string crossings light in the upper half."
-}
+```bash
+npm run import-csv
 ```
 
-- Required fields: `id`, `composer`, `title`, `category` (`"Repertoire"`, `"Etude"`, or `"Scales"`).
-- Optional fields: `bookTitle` (omit for standalone single pieces), `learnedYear`, `comment`, `youtubeUrl` (adds the red play button when included).
+You can also point it at any exported CSV file:
+
+```bash
+npm run import-csv -- path/to/my-pieces.csv
+```
+
+Commit and push `src/data/practice.json` (and optionally `practice.csv`) to `main`—GitHub Actions will automatically rebuild and update your live site.
+
+---
+
+## 2. Deploy to GitHub Pages (One-Time Setup)
+
+1. Push this project to a GitHub repository on the `main` branch.
+2. In GitHub, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+4. Every push to `main` automatically deploys to `https://<your-username>.github.io/<repo-name>/`.

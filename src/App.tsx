@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { ExternalLink, Play, Square, X } from 'lucide-react';
 import practiceJson from './data/practice.json';
 import {
@@ -12,9 +12,8 @@ import {
   getYouTubeWatchUrl,
 } from './utils/youtube';
 import FourStringsGraphic from './components/FourStringsGraphic';
-import JsonHelperDrawer from './components/JsonHelperDrawer';
 
-const bundledEntries = practiceJson as PracticeEntry[];
+const entries = practiceJson as PracticeEntry[];
 
 interface GroupedSection {
   key: string;
@@ -24,16 +23,28 @@ interface GroupedSection {
   items: PracticeEntry[];
 }
 
-function isEditRouteActive(): boolean {
-  if (typeof window === 'undefined') return false;
-  return (
-    window.location.hash === '#edit' ||
-    new URLSearchParams(window.location.search).has('edit')
-  );
-}
+const SHORT_MONTHS = [
+  'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+  'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
+] as const;
 
-function formatLearnedYear(year?: number | string): string {
-  return year !== undefined && year !== '' ? `learned ${year}` : '';
+function formatLearnedDate(value?: string | number): string {
+  if (value === undefined || value === null) return '';
+  const raw = String(value).trim();
+  if (!raw) return '';
+
+  const match = /^(\d{4})(?:[-/.](\d{1,2})(?:[-/.](\d{1,2}))?)?$/.exec(raw);
+  if (!match) return `learned ${raw}`;
+
+  const [, year, monthStr, dayStr] = match;
+  if (!monthStr) return `learned ${year}`;
+
+  const monthIdx = Number(monthStr) - 1;
+  if (monthIdx < 0 || monthIdx > 11) return `learned ${raw}`;
+  const monthName = SHORT_MONTHS[monthIdx];
+
+  if (!dayStr) return `learned ${monthName} ${year}`;
+  return `learned ${monthName} ${Number(dayStr)}, ${year}`;
 }
 
 function NowPlayingPanel({
@@ -92,7 +103,7 @@ function NowPlayingPanel({
         )}
         <div className="mt-3 flex items-center justify-between text-[14px] text-[#635F56]">
           <span className="font-note text-[17px] text-[#6F6A61]">
-            {formatLearnedYear(entry.learnedYear)}
+            {formatLearnedDate(entry.learnedDate)}
           </span>
           <a
             href={getYouTubeWatchUrl(videoId)}
@@ -110,30 +121,15 @@ function NowPlayingPanel({
 }
 
 export default function App() {
-  const [entries, setEntries] = useState<PracticeEntry[]>(bundledEntries);
   const [activeCategory, setActiveCategory] = useState<FilterCategory>('All');
   const [playingEntryId, setPlayingEntryId] = useState<string | null>(null);
-  const [editDrawerOpen, setEditDrawerOpen] = useState<boolean>(isEditRouteActive);
-
-  useEffect(() => {
-    const onHashChange = () => setEditDrawerOpen(isEditRouteActive());
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
-  }, []);
-
-  const handleCloseEditDrawer = () => {
-    setEditDrawerOpen(false);
-    if (window.location.hash === '#edit') {
-      window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    }
-  };
 
   const filteredEntries = useMemo(
     () =>
       activeCategory === 'All'
         ? entries
         : entries.filter((entry) => entry.category === activeCategory),
-    [entries, activeCategory]
+    [activeCategory]
   );
 
   const recordedCount = useMemo(
@@ -175,7 +171,7 @@ export default function App() {
 
   const playingEntry = useMemo(
     () => entries.find((e) => e.id === playingEntryId) ?? null,
-    [entries, playingEntryId]
+    [playingEntryId]
   );
   const playingVideoId = extractYouTubeId(playingEntry?.youtubeUrl);
 
@@ -245,7 +241,9 @@ export default function App() {
             {alphabeticalSections.length === 0 ? (
               <div className="flex h-full items-center justify-center px-8 py-20">
                 <p className="text-[18px] italic text-[#635F56]">
-                  No pieces recorded in this category.
+                  {activeCategory === 'All'
+                    ? 'No pieces recorded yet.'
+                    : 'No pieces recorded in this category.'}
                 </p>
               </div>
             ) : (
@@ -284,7 +282,7 @@ export default function App() {
                       {section.items.map((entry, idx) => {
                         const videoId = extractYouTubeId(entry.youtubeUrl);
                         const isPlaying = playingEntryId === entry.id && Boolean(videoId);
-                        const learnedLabel = formatLearnedYear(entry.learnedYear);
+                        const learnedLabel = formatLearnedDate(entry.learnedDate);
 
                         return (
                           <li
@@ -361,16 +359,19 @@ export default function App() {
             )}
           </main>
         </div>
-      </div>
 
-      {/* Hidden JSON Editor Drawer — opens only when visiting #edit */}
-      {editDrawerOpen && (
-        <JsonHelperDrawer
-          entries={entries}
-          onChangeEntries={setEntries}
-          onClose={handleCloseEditDrawer}
-        />
-      )}
+        {/* Bottom Poster Footnote Strip */}
+        <footer className="flex shrink-0 flex-col border-t border-[#181715] text-[13.5px] italic text-[#635F56] lg:h-10 lg:flex-row">
+          <div className="flex items-center px-5 py-2 sm:px-8 lg:w-[37%] lg:border-r lg:border-[#181715] lg:px-7 lg:py-0">
+            <span>A personal log of violin study &amp; recordings.</span>
+          </div>
+          <div className="flex items-center justify-between border-t border-[#181715]/15 px-5 py-2 sm:px-8 lg:w-[63%] lg:justify-end lg:border-t-0 lg:py-0">
+            <span className="printed-num">
+              Copyright © {new Date().getFullYear()} Practice. All rights reserved.
+            </span>
+          </div>
+        </footer>
+      </div>
     </div>
   );
 }

@@ -12,8 +12,8 @@ export interface PracticeEntry {
   bookTitle?: string;
   /** Practice category for filtering */
   category: PracticeCategory;
-  /** Optional: year learned (e.g., 2025 or "2026") */
-  learnedYear?: number | string;
+  /** Optional: date learned — YYYY, YYYY-MM, or YYYY-MM-DD */
+  learnedDate?: string | number;
   /** Optional: short practice comment shown beneath the piece */
   comment?: string;
   /** Optional: YouTube link to enable the Play button */
